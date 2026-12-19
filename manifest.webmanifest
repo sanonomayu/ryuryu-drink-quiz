@@ -5,5 +5,11 @@
   "display": "standalone",
   "background_color": "#f5f7f3",
   "theme_color": "#315b48",
-  "icons": []
+  "icons": [
+    {
+      "src": "./apple-touch-icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
 }
